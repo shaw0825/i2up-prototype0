@@ -1,0 +1,50 @@
+// Element Plus overrides aligned with the i2up disaster recovery console UI
+
+.el-button--primary {
+  --el-button-bg-color: var(--i2-primary);
+  --el-button-border-color: var(--i2-primary);
+  --el-button-hover-bg-color: var(--i2-primary-hover);
+  --el-button-hover-border-color: var(--i2-primary-hover);
+  --el-button-active-bg-color: var(--i2-primary-active);
+  --el-button-active-border-color: var(--i2-primary-active);
+}
+
+.el-button--warning {
+  --el-button-bg-color: var(--i2-warning);
+  --el-button-border-color: var(--i2-warning);
+  --el-button-hover-bg-color: var(--i2-warning-hover);
+  --el-button-hover-border-color: var(--i2-warning-hover);
+  --el-button-active-bg-color: var(--i2-warning-active);
+  --el-button-active-border-color: var(--i2-warning-active);
+  --el-button-text-color: #ffffff;
+}
+
+.i2-table {
+  --el-table-border-color: #eef1f6;
+  --el-table-header-bg-color: var(--i2-bg-table-header);
+  --el-table-row-hover-bg-color: #f6f9fe;
+  font-size: 13px;
+
+  .el-table__header-wrapper th.el-table__cell {
+    background-color: var(--i2-bg-table-header);
+    color: #3d4757;
+    font-weight: 500;
+    height: 40px;
+    padding: 6px 0;
+  }
+
+  .el-table__body td.el-table__cell {
+    color: #3d4757;
+    height: 40px;
+    padding: 6px 0;
+  }
+}
+
+.el-pagination {
+  --el-pagination-font-size: 12px;
+  --el-pagination-button-height: 28px;
+}
+
+.el-breadcrumb {
+  font-size: 13px;
+}

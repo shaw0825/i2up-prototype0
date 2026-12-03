@@ -1,0 +1,36 @@
+:root {
+  --i2-primary: #1882ff;
+  --i2-primary-hover: #3b96ff;
+  --i2-primary-active: #0f6de0;
+  --i2-primary-light-bg: #eef5ff;
+  --i2-primary-light-border: #cde1ff;
+
+  --i2-warning: #dfa842;
+  --i2-warning-hover: #e7b960;
+  --i2-warning-active: #c9922e;
+
+  --i2-online: #44b8f8;
+  --i2-success: #22c55e;
+  --i2-danger: #f56c6c;
+
+  --i2-bg-page: #f3f6fb;
+  --i2-bg-card: #ffffff;
+  --i2-bg-sidebar: #ffffff;
+  --i2-bg-table-header: #f7f8fa;
+
+  --i2-border-color: #e6ebf2;
+  --i2-border-light: #eff3f8;
+
+  --i2-text-primary: #303133;
+  --i2-text-regular: #4e5969;
+  --i2-text-secondary: #86909c;
+  --i2-text-muted: #9aa4b2;
+
+  --i2-sidebar-width: 214px;
+  --i2-sidebar-collapsed-width: 64px;
+  --i2-header-height: 52px;
+  --i2-statusbar-height: 30px;
+
+  --el-color-primary: var(--i2-primary);
+  --el-color-warning: var(--i2-warning);
+}
